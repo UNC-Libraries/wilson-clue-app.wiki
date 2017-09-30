@@ -7,7 +7,7 @@ Teams of 3-5 students are asked to find the Who (Suspect), What (Library Locatio
 
 If you have more questions about gameplay or the game in general, you can contact wilsonclue@listserv.unc.edu
 
-## Application Structure
+## Application
 
 ### Web
 The **web** portion of the application is the homepage for the event, archives past games, and manages player registration.
