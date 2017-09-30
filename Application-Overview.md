@@ -1,7 +1,7 @@
 # Web
 The **web** portion of the application is the homepage for the event, archives past games, and manages player registration.
 
-1. Clue Homepage
+1. [Clue Homepage](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Clue-Homepage)
 2. Archive
 3. Player Registration
 
