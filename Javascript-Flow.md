@@ -1,4 +1,3 @@
-# Javascript Flow
 There are 2 javascript files in `./resources/assets/js/`. `app.js` is a constant that contains all the application functions. `router.js` instantiates these functions based on the current route information which is added as `data` attributes on the `<body>` element.
 
 For example:
