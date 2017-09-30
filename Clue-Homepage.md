@@ -1,6 +1,7 @@
-Information about the game, committee members, and past games. Views are found in .
+Information about the game, committee members, and past games.
 
 # Resources
+* Controller: `app/Http/Controllers/WebController.php`, `index()`
 * Views: `resources/views/web/*`
 * CSS: `resources/assets/scss/web.scss`
 
