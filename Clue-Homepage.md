@@ -4,6 +4,7 @@ Information about the game, committee members, and past games.
 * Controller: `app/Http/Controllers/WebController.php`, `index()`
 * Views: `resources/views/web/*`
 * CSS: `resources/assets/scss/web.scss`
+* Models: Game, Agent, Suspect
 
 ## Notes
 ### Main site message
