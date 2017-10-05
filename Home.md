@@ -11,6 +11,6 @@ If you have more questions about gameplay or the game in general, you can contac
 * [Application Overview](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Application-Overview)
   * Web
     * [Clue Homepage](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Clue-Homepage)
-* [Javascript Flow](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Javascript-Flow)
+  * [Javascript Flow](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Javascript-Flow)
 * Miscellany
-* [Testing a Game](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Testing-a-Game)
+  * [Testing a Game](https://github.com/UNC-Libraries/wilson-clue-app/wiki/Testing-a-Game)
