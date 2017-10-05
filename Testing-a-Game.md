@@ -1,7 +1,7 @@
 Games automatically open and close based on their start and end time. Though this can be changed in the admin interface, many other site variables are based on these times. For example, when registration is open it displays the start time, which is based on the entry in the database.
 
 ### Testing Local and Dev environments
-Since these environments are not meant for public consumption, you can simply change the start and end times of the game you want to test. Or you can follow the process below.
+Since these environments are not meant for public consumption, you can simply change the start and end times of the game you want to test. Or you can follow the process below replacing the clue.unc.edu subdomain with the dev or local domain.
 
 ### Testing Production Game
 We don't want to adjust the start and end times of an upcoming/production game. So there is a workaround that allows admins to temporarily activate the game interface on a single device.
