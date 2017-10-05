@@ -9,10 +9,10 @@ We don't want to adjust the start and end times of an upcoming/production game. 
 1. Create a test team. This team can be on the waitlist
 2. Add the person who will be testing the game to the team. This is the **"game-tester"**
 3. On the device you want to use to test the game, go to https://clue.unc.edu/test-game
-  * **Note:** This url will only work if there is an active game.
+    * **Note:** This url will only work if there is an active game.
 4. You will be prompted to enter your administrative username and password. 
-  * Essentially, you are "approving" the test-game on this device
+    * Essentially, you are "approving" the test-game on this device
 5. Then you will be prompted for the **game-tester's** username and password.
-  * The game-tester is logging in as normal
+    * The game-tester is logging in as normal
 
 Once the logins are complete, the game-tester can use the interface normally.
